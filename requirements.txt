@@ -1,0 +1,5 @@
+# Brayan Pedro Avendaño | Matrícula 2131120368 | Ingeniería en Software | Universidad Politécnica de Pachuca
+flask==3.0.2
+requests==2.31.0
+gunicorn
+tzdata
